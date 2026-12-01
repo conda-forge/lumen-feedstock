@@ -1,5 +1,5 @@
 {% set name = "lumen" %}
-{% set version = "1.4.0" %}
+{% set version = "1.4.1" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 1e6f090d679275a10462df9bb299616732e7105bc6e0d289b63b7e774cba62da
+  sha256: da904c97051ac676090ae54420ac6cd2534a4b2e125b257ef6c3fd0c5761e2b2
 
 build:
   number: 0
@@ -65,7 +65,7 @@ outputs:
         - pyyaml
         - requests
         - semchunk
-        - sqlglot
+        - sqlglot >=26.26.0
         - sqlglotc
         - tabulate
         - tiktoken
